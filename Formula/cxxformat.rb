@@ -1,7 +1,6 @@
 class Cxxformat < Formula
   desc "Structured-indentation formatter for C++ source code"
   homepage "https://github.com/jwezel/cxxformat"
-  version "0.1.0"
   license "MIT"
 
   on_macos do
