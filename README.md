@@ -14,6 +14,12 @@ Or in one line:
 brew install jwezel/cxxformat/cxxformat
 ```
 
+If Homebrew asks you to trust the tap, run:
+
+```sh
+brew trust jwezel/cxxformat
+```
+
 The formula installs prebuilt binaries:
 
 * macOS arm64
