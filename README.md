@@ -19,6 +19,7 @@ The formula installs prebuilt binaries:
 * macOS arm64
 * macOS x86_64
 * Linux x86_64
+* Linux arm64
 
 Check the installed version:
 
