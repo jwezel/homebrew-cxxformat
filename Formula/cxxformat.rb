@@ -7,13 +7,13 @@ class Cxxformat < Formula
     on_arm do
       url "https://github.com/jwezel/cxxformat/releases/download/v0.1.0/cxxformat-0.1.0-macos-arm64.tar.gz",
         header: "Accept: application/octet-stream"
-      sha256 "cd16e749bf8368f0ced9722c29096344fd4e583aed19bf0c2b222034bdd13f48"
+      sha256 "3bb1a4a435eee1bc928d19aa2c61c6f7c023c2cdbae0569ffa87609df6890dc6"
     end
 
     on_intel do
       url "https://github.com/jwezel/cxxformat/releases/download/v0.1.0/cxxformat-0.1.0-macos-x86_64.tar.gz",
         header: "Accept: application/octet-stream"
-      sha256 "2d6c06b15a58295898c261c320b0edf4a5fbb91759eca5ef24a1eb36a79744a7"
+      sha256 "180f4a2f22ff711a4927ad72ddd71b336d8c765a5f475f2faf9b72ef60b4da5f"
     end
   end
 
@@ -27,7 +27,7 @@ class Cxxformat < Formula
     on_intel do
       url "https://github.com/jwezel/cxxformat/releases/download/v0.1.0/cxxformat-0.1.0-linux-x86_64.tar.gz",
         header: "Accept: application/octet-stream"
-      sha256 "4e094fccad33390ad50649a1c857ec368689dfb75abde5f62a3fd1ce09e0fde4"
+      sha256 "4b41403550759889dc71dd019a7e250cbd373e90b66b33ec189d0c377c0b28f6"
     end
   end
 
